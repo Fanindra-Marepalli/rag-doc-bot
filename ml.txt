@@ -1,0 +1,5 @@
+Machine Learning is a subset of Artificial Intelligence that focuses on building systems that learn from data. Instead of being explicitly programmed, machine learning models improve their performance as they are exposed to more data.
+
+There are three main types of machine learning: Supervised Learning, Unsupervised Learning, and Reinforcement Learning.
+
+Machine learning is used in recommendation systems, fraud detection, image recognition, and natural language processing.

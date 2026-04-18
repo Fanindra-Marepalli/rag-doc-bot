@@ -1,0 +1,5 @@
+Artificial Intelligence (AI) is the simulation of human intelligence in machines. These machines are programmed to think like humans and mimic their actions. AI systems can learn from data, recognize patterns, and make decisions.
+
+There are different types of AI such as Narrow AI, General AI, and Super AI. Narrow AI is designed for specific tasks like voice assistants. General AI aims to perform any intellectual task like humans.
+
+AI is widely used in healthcare, finance, education, and transportation. It helps in automation, improving efficiency, and solving complex problems.

@@ -1,0 +1,5 @@
+Cloud computing is the delivery of computing services such as servers, storage, databases, networking, software, and analytics over the internet.
+
+It allows users to access data and applications from anywhere without managing physical hardware. Popular cloud service models include IaaS, PaaS, and SaaS.
+
+Cloud computing improves scalability, flexibility, and cost efficiency for businesses.
